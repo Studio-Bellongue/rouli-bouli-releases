@@ -1,0 +1,1 @@
+Repo public pour le release des installateurs du Client Rouli Bouli
